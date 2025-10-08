@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    background-color: rgb(159, 159, 159);
+}
+/* navbar */
+header {
+    padding: 1rem;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.4);
+
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 10px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand h3 {
+    margin: 0;
+    font-size: 14px;
+    color: rgb(38, 0, 49);
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+}
+
+.nav a {
+    margin: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn {
+    background-color: rgb(38, 0, 49);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* hero */
+main {
+    min-height: 400px;
+    background-color: rgb(132, 132, 132);
+}
+
+/* footer */
+footer {
+    margin: 20px;
+}
+
+.sub {
+    display: flex;
+    gap: 0px;
+    margin-top: 10px;
+}
+.sub input[type="email"] {
+    padding: 10px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    width: 250px;
+}
